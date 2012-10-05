@@ -21,6 +21,7 @@ Chapter leaders have the same rights as warblers and cause owners plus a whole h
 2. [Managing your socials]()
 3. [Managing friends in your chapter]()
 4. [Managing causes in your chapter]()
+5. [Contribute to the Good Advice Wiki]()
 
 ## Superusers
 
