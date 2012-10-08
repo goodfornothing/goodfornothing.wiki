@@ -1,4 +1,10 @@
-Fledgling documentation for warblers, cause owners, chapter leaders, and superusers.
+The Good for Nothing administration tools are available to Warblers, Causes, Leaders and Superadmins.
+
+They can be accessed at [http://wwww.goodfornothing.com/admin](http://wwww.goodfornothing.com/admin). If you have any difficulty accessing any functionality you feel you should have rights to play with, [drop us a note](mailti:hello@goodfornothing.com).
+
+## General
+
+1. 
 
 ## Warblers
 
