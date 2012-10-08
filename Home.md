@@ -1,25 +1,25 @@
-The Good for Nothing administration tools are available to Warblers, Causes, Leaders and Superadmins.
+The Good for Nothing administration tools are available to warblers, cause owners, chapter leaders and super-admins.
 
-They can be accessed at [http://wwww.goodfornothing.com/admin](http://wwww.goodfornothing.com/admin). If you have any difficulty accessing any functionality you feel you should have rights to play with, [drop us a note](mailti:hello@goodfornothing.com).
+They can be accessed at [http://wwww.goodfornothing.com/admin](http://wwww.goodfornothing.com/admin) using the email and password you joined with. If you have difficulty accessing any functionality you feel you should have sufficient rights to play with [drop us](mailto:hello@goodfornothing.com) a note.
 
 ## General
 
-1. 
+1. [The post editor]()
 
-## Warblers
+## 1. Warblers
 
 Warblers have rights to create warbles and blog posts. They can edit and delete their own warbles and posts, but not those created by others.
 
 1. [Writing and editing warbles]()
 2. [Writing and editing blog posts]()
 
-## Cause Owners
+## 2. Cause Owners
 
 Cause owners have the same rights as warblers but can also manage their causes challenges.
 
 1. [Managing your challenges]()
 
-## Chapter Leaders
+## 3. Chapter Leaders
 
 Chapter leaders have the same rights as warblers and cause owners plus a whole host of other functionality to help them run their chapter.
 
@@ -30,6 +30,6 @@ Chapter leaders have the same rights as warblers and cause owners plus a whole h
 5. [Create challenges for your causes]()
 5. [Contribute to the Good Advice Wiki]()
 
-## Superusers
+## 4. Superusers
 
 Superusers can do pretty much everything, but can not fly.
