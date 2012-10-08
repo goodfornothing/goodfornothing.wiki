@@ -4,7 +4,7 @@ They can be accessed at [http://wwww.goodfornothing.com/admin](http://wwww.goodf
 
 ## Useful for everyone
 
-1. General layout of administration tools
+1. [General layout of administration tools]()
 2. [The post editor]()
 
 ## Warblers
