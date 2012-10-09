@@ -2,8 +2,6 @@ Welcome to the Good for Nothing Hive user documentation.
 
 The Hive is a set of community tools accessible to _warblers_, _venture owners_, _chapter leaders_ and _admins_, it can be accessed at [http://wwww.goodfornothing.com/hive/](http://wwww.goodfornothing.com/hive) using the email and password with which you joined the community.
 
-Drop us a [note](mailto:hello@goodfornothing.com) if you are still running into difficulty after reading the following documentation.
-
 ## Warblers
 
 Warblers are the community members who keep us up to date with the what's going on. They provide a stream of consciousness around topics that matter by writing short-form _trills_ (comments on things they find) or long-form _posts_ (ideas, analysis and general ponderances).
@@ -48,3 +46,5 @@ Admins have full permission to break whatever they please. Along with all of the
 ## Other bits and bobs
 
 1. [The content editor](wiki/The-Post-Editor)
+
+Drop us a [note](mailto:hello@goodfornothing.com) if you are still running into difficulty after reading the following documentation.
