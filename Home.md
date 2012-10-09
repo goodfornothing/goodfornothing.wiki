@@ -1,4 +1,4 @@
-
+.
 
 The Good for Nothing Hive is accessible to warblers, venture owners, chapter leaders and admins.
 
