@@ -1,4 +1,4 @@
-Welcome to the Good for Nothing Hive user documentation.
+Welcome to the Good for Nothing Hive user docs.
 
 The Good for Nothing Hive is accessible to warblers, venture owners, chapter leaders and admins.
 
