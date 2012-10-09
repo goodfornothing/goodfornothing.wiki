@@ -1,8 +1,15 @@
 Welcome to the Good for Nothing Hive user docs.
 
-The Good for Nothing Hive is accessible to warblers, venture owners, chapter leaders and admins. It can be accessed at [http://wwww.goodfornothing.com/hive](http://wwww.goodfornothing.com/hive) using the email and password you joined the community with. If you have difficulty accessing any functionality you feel you need to play with [drop us a note](mailto:hello@goodfornothing.com) and we'll work something out.
+The Good for Nothing Hive is accessible to warblers, venture owners, chapter leaders and admins. 
 
-## Functionality for warblers
+It can be accessed at [http://wwww.goodfornothing.com/hive](http://wwww.goodfornothing.com/hive) using the email and password you joined the community with. If you have difficulty accessing any functionality you feel you need to play with [drop us a note](mailto:hello@goodfornothing.com) and we'll work something out.
+
+## Warblers
+
+Warblers are community members who keep us all up to date with the what's going on, they provide a stream of
+consciousness around topics that matter by writing short-form _trills_ (comments on things they find) or long-form _posts_ (ideas, analysis and general ponderances).
+
+### Hive permissions
 
 Warblers have rights to create trills and posts. They can edit and delete their own trills and posts, but not those created by others.
 
