@@ -23,7 +23,7 @@ Venture owners have the same rights as **Warblers** but can also manage their ve
 
 1. [Managing your challenges](wiki/Challenges)
 
-## Functionality for chapter leaders
+## Chapter leaders
 
 Chapter leaders have the same rights as **Warblers** and **Venture owners** plus a whole host of other functionality to help them run their chapter.
 
@@ -34,7 +34,7 @@ Chapter leaders have the same rights as **Warblers** and **Venture owners** plus
 5. [Create challenges for your ventures](wiki/Challenges)
 5. [Contribute to the Good Advice Wiki](wiki/Advice-Wiki)
 
-## Functionality for admins
+## Administrators
 
 Admins have full permission to break whatever they please. Along with all of the above they can edit and delete resources with no regard for ownership and...
 
@@ -47,4 +47,4 @@ Admins have full permission to break whatever they please. Along with all of the
 
 1. [The content editor](wiki/The-Post-Editor)
 
-Drop us a [note](mailto:hello@goodfornothing.com) if you are still running into difficulty after reading the following documentation.
+Drop us a [note](mailto:hello@goodfornothing.com) if you are still running into difficulty after reading the above documentation.
