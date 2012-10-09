@@ -14,7 +14,7 @@ Warblers have rights to create warbles and blog posts. They can edit and delete 
 1. [Writing and editing warbles]()
 2. [Writing and editing blog posts]()
 
-## ...cause owners
+## ...for cause owners
 
 Cause owners have the same rights as warblers but can also manage their causes challenges.
 
