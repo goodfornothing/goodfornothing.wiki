@@ -1,30 +1,33 @@
-Welcome to the Good for Nothing Hive user docs.
+Welcome to the Good for Nothing Hive user documentation.
 
-The Good for Nothing Hive is accessible to warblers, venture owners, chapter leaders and admins. 
+The Hive is a set of community tools accessible to _warblers_, _venture owners_, _chapter leaders_ and _admins_, it can be accessed at [http://wwww.goodfornothing.com/hive/](http://wwww.goodfornothing.com/hive) using the email and password with which you joined the community.
 
-It can be accessed at [http://wwww.goodfornothing.com/hive](http://wwww.goodfornothing.com/hive) using the email and password you joined the community with. If you have difficulty accessing any functionality you feel you need to play with [drop us a note](mailto:hello@goodfornothing.com) and we'll work something out.
+Drop us a [note](mailto:hello@goodfornothing.com) if you are still running into difficulty after reading the following documentation.
 
 ## Warblers
 
-Warblers are community members who keep us all up to date with the what's going on, they provide a stream of
-consciousness around topics that matter by writing short-form _trills_ (comments on things they find) or long-form _posts_ (ideas, analysis and general ponderances).
+Warblers are the community members who keep us up to date with the what's going on. They provide a stream of consciousness around topics that matter by writing short-form _trills_ (comments on things they find) or long-form _posts_ (ideas, analysis and general ponderances).
 
-### Hive permissions
+### Hive functionality
 
 Warblers have rights to create trills and posts. They can edit and delete their own trills and posts, but not those created by others.
 
 1. [Writing and editing trills](wiki/Trills)
 2. [Writing and editing posts](wiki/Posts)
 
-## Functionality for venture owners
+## Venture owners
 
-Venture owners have the same rights as warblers but can also manage their venture's challenges.
+Ventures provide purpose to the community in the form of _challenges_. _Venture owners_ are the point of contact for collaboration with other members of the community around challenges.
+
+### Hive functionality
+
+Venture owners have the same rights as **Warblers** but can also manage their venture's challenges.
 
 1. [Managing your challenges](wiki/Challenges)
 
 ## Functionality for chapter leaders
 
-Chapter leaders have the same rights as warblers and venture owners plus a whole host of other functionality to help them run their chapter.
+Chapter leaders have the same rights as **Warblers** and **Venture owners** plus a whole host of other functionality to help them run their chapter.
 
 1. [Managing your gigs](wiki/Gigs)
 2. [Managing your socials](wiki/Socials)
