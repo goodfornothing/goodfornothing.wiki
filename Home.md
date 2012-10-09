@@ -7,7 +7,7 @@ It can be accessed at [http://wwww.goodfornothing.com/hive](http://wwww.goodforn
 1. [General layout of administration tools]()
 2. [The post editor]()
 
-## For Warblers
+## ...for warblers
 
 Warblers have rights to create warbles and blog posts. They can edit and delete their own warbles and posts, but not those created by others.
 
