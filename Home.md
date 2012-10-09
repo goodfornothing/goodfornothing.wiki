@@ -1,21 +1,21 @@
-
+-
 1. [The basics](basics)
 2. [The post editor](editor)
 
-## ...for warblers
+## Functionality for warblers
 
 Warblers have rights to create warbles and blog posts. They can edit and delete their own warbles and posts, but not those created by others.
 
 1. [Writing and editing warbles](warbles)
 2. [Writing and editing blog posts](posts)
 
-## ...for venture owners
+## Functionality for venture owners
 
 Venture owners have the same rights as warblers but can also manage their venture's challenges.
 
 1. [Managing your challenges](challenges)
 
-## ...for chapter leaders
+## Functionality for chapter leaders
 
 Chapter leaders have the same rights as warblers and venture owners plus a whole host of other functionality to help them run their chapter.
 
@@ -26,7 +26,7 @@ Chapter leaders have the same rights as warblers and venture owners plus a whole
 5. [Create challenges for your ventures](challenges)
 5. [Contribute to the Good Advice Wiki](advice)
 
-## ...for admins
+## Functionality for admins
 
 Admins have full permission to break whatever they please. As well as everything above they can edit and delete resources regardless of ownership and:
 
