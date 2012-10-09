@@ -1,4 +1,3 @@
-## General
 
 1. [The basics](basics)
 2. [The post editor](editor)
