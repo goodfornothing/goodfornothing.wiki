@@ -37,6 +37,6 @@ Admins have full permission to break whatever they please. As well as everything
 3. [Manage issues](wiki/Issues)
 4. [Manage chapters](wiki/Chapters)
 
-## What's that fancy content editor all about?
+## Other bits and bobs
 
 1. [The content editor](wiki/The-Post-Editor)
