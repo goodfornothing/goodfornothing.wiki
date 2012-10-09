@@ -35,7 +35,7 @@ Chapter leaders have the same rights as warblers and venture owners plus a whole
 
 Admins have full permission to break whatever they please. As well as everything above they can edit and delete resources regardless of ownership and:
 
-1. [Manage site-wide skill]()
-2. [Manage site-wide issues]()
-3. [Manage user privileges]()
+1. [Manage user privileges]()
+2. [Manage skills]()
+3. [Manage issues]()
 4. [Manage chapters]()
