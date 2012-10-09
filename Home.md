@@ -6,10 +6,10 @@ It can be accessed at [http://wwww.goodfornothing.com/hive](http://wwww.goodforn
 
 ## Functionality for warblers
 
-Warblers have rights to create warbles and blog posts. They can edit and delete their own warbles and posts, but not those created by others.
+Warblers have rights to create trills and posts. They can edit and delete their own trills and posts, but not those created by others.
 
-1. [Writing and editing warbles](wiki/Warbles)
-2. [Writing and editing blog posts](wiki/Posts)
+1. [Writing and editing trills](wiki/Trills)
+2. [Writing and editing posts](wiki/Posts)
 
 ## Functionality for venture owners
 
@@ -30,7 +30,7 @@ Chapter leaders have the same rights as warblers and venture owners plus a whole
 
 ## Functionality for admins
 
-Admins have full permission to break whatever they please. As well as everything above they can edit and delete resources regardless of ownership and:
+Admins have full permission to break whatever they please. Along with all of the above they can edit and delete resources with no regard for ownership and...
 
 1. [Manage user privileges](wiki/Users)
 2. [Manage skills](wiki/Skills)
