@@ -2,9 +2,9 @@ The Good for Nothing Hive is accessible to warblers, cause owners, chapter leade
 
 It can be accessed at [http://wwww.goodfornothing.com/hive](http://wwww.goodfornothing.com/hive) using the email and password you joined with. If you have difficulty accessing any functionality you feel you should have sufficient rights to play with [drop us](mailto:hello@goodfornothing.com) a note.
 
-## Useful for everyone
+## General
 
-1. [General layout of administration tools]()
+1. [Hive layout]()
 2. [The post editor]()
 
 ## ...for warblers
