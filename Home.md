@@ -1,5 +1,5 @@
--
-1. [The basics](basics)
+--
+1. [The basics](wiki/The-Basics)
 2. [The post editor](editor)
 
 ## Functionality for warblers
