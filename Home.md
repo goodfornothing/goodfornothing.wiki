@@ -32,7 +32,8 @@ Chapter leaders have the same rights as **Warblers** and **Venture owners** plus
 3. [Managing friends](wiki/Friends)
 4. [Managing ventures](wiki/Ventures)
 5. [Create challenges for your ventures](wiki/Challenges)
-5. [Contribute to the Good Advice Wiki](wiki/Advice-Wiki)
+6. [Contribute to the Good Advice Wiki](wiki/Advice-Wiki)
+7. [Writing Good for Nothing update posts](wiki/Updates)
 
 ## Administrators
 
