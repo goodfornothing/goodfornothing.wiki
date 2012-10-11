@@ -46,6 +46,6 @@ Admins have full permission to break whatever they please. Along with all of the
 
 ## Other bits and bobs
 
-1. [The content editor](wiki/The-Post-Editor)
+1. [The content editor](wiki/The-Content-Editor)
 
 Drop us a [note](mailto:hello@goodfornothing.com) if you are still running into difficulty after reading the above documentation.
