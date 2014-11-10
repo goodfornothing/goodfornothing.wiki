@@ -6,7 +6,7 @@ The Hive is a set of community tools accessible to _warblers_, _venture owners_,
 
 Warblers are the community members who keep us up to date with the what's going on. They provide a stream of consciousness around topics that matter by writing short-form _trills_ (comments on things they find) or long-form _posts_ (ideas, analysis and general ponderances).
 
-1. How to become a warbler
+1. [How to become a warbler](https://github.com/goodfornothing/goodfornothing/wiki/Warblings)
 
 ### Hive functionality
 
