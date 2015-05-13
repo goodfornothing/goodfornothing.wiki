@@ -1,4 +1,4 @@
-Welcome to the Good for Nothing Hive user documentation.
+Welcome to the Good for Nothing Hive user wiki!
 
 The Hive is a set of community tools accessible to _warblers_, _venture owners_, _chapter leaders_ and _admins_, it can be accessed at [http://wwww.goodfornothing.com/hive/](http://wwww.goodfornothing.com/hive) using the email and password with which you joined the community.
 
