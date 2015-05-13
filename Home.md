@@ -1,6 +1,6 @@
 Welcome to the Good for Nothing Hive user wiki!
 
-This is the space for us all the share things we've learnt about doing good for nothing so that we can learn from each other. 
+This is the space for us all to share things we've learnt about doing good for nothing so that we can learn from each other. 
 
 * Mothership is just moving over content so please bear with us if things are a little bear right now! *
 
