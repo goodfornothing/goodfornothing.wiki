@@ -1,5 +1,9 @@
 Welcome to the Good for Nothing Hive user wiki!
 
+This is the space for us all the share things we've learnt about doing good for nothing so that we can learn from each other. 
+
+* Mothership is just moving over content so please bear with us if things are a little bear right now! *
+
 The Hive is a set of community tools accessible to _warblers_, _venture owners_, _chapter leaders_ and _admins_, it can be accessed at [http://wwww.goodfornothing.com/hive/](http://wwww.goodfornothing.com/hive) using the email and password with which you joined the community.
 
 ## Warblers
