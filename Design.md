@@ -1,0 +1,21 @@
+The look and feel of GFN is fixed. We've worked really hard finding our personality and voice, so please take the assets, materials and guidelines we've created and make them work for your city.
+
+In terms of communicating your events, the basic requirement is an eflyer and poster, you can take the template we've provided and customise it with your information (click on the poster to download the file).
+
+[![GFN gig template](http://goodfornothing.s3.amazonaws.com/toolkit/thumbnails/GFN_Gig.png)](http://goodfornothing.s3.amazonaws.com/toolkit/posters/GFN_Template_Final.ai)
+[![GFN in a Pub Poster](http://goodfornothing.s3.amazonaws.com/toolkit/thumbnails/GFNinaPub.png)](http://goodfornothing.s3.amazonaws.com/toolkit/posters/GFNinaPub.png)
+[![GFN Meetup Poster](http://goodfornothing.s3.amazonaws.com/toolkit/thumbnails/GFN_Meetup.png)](http://goodfornothing.s3.amazonaws.com/toolkit/posters/GFN_Meetup_V2_A3.pdf)
+[![GFN Spread the Word Poster](http://goodfornothing.s3.amazonaws.com/toolkit/thumbnails/GFN_SpreadTheWord.png)](http://goodfornothing.s3.amazonaws.com/toolkit/posters/GFN_SpreadTheWord_A3.pdf)
+
+These are useful for posting in web spaces, on blogs and sites, emailing to people and for physiclly downloading and sticking up old school stylee.
+
+Some chapters have created their own custom designs so if you're a designer and fancy creating from scratch, have a look here at how other cities have done their thing.
+
+![Summer of Love poster](http://goodfornothing.s3.amazonaws.com/toolkit/thumbnails/SummerOfLove_NoVenue.png)
+![Ship Shape poster](http://goodfornothing.s3.amazonaws.com/toolkit/thumbnails/shipshape.png)
+![Northern Soul Poster](http://goodfornothing.s3.amazonaws.com/toolkit/thumbnails/NorthernSoul_V1.png)
+![Future Youth poster](http://goodfornothing.s3.amazonaws.com/toolkit/thumbnails/FutureYouth_A3Final.png)
+
+We have created our own Good for Nothing font, so please use it if you're going to create bespoke comms, [grab it here](https://www.dropbox.com/sh/5y6a5lp8ro2vtlx/9IE1VNLnnk/Fonts).
+
+You'll also find [various flavours of the logo](https://www.dropbox.com/sh/5y6a5lp8ro2vtlx/WtwDwMPBBE/Logo) in the public toolkit dropbox.
