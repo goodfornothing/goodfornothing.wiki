@@ -125,11 +125,13 @@ You'll need to arrive early to prepare the venue, put out stationary, move chair
 
 [![Stuff we've learnt poster](http://goodfornothing.s3.amazonaws.com/toolkit/thumbnails/GFN_StuffWe%27veLearnt_A3.png)](http://goodfornothing.s3.amazonaws.com/toolkit/posters/GFN_StuffWe%27veLearnt_A3.pdf)
 [![Support the true innovators poster](http://goodfornothing.s3.amazonaws.com/toolkit/thumbnails/GFN_3Practices_TrueInnovators_A3.png)](http://goodfornothing.s3.amazonaws.com/toolkit/posters/GFN_3Practices_TrueInnovators_A3.pdf)
+
 [![Collaborate and experiment poster](http://goodfornothing.s3.amazonaws.com/toolkit/thumbnails/GFN_3Practices_CollaborateExperiment_A3.png)](http://goodfornothing.s3.amazonaws.com/toolkit/posters/GFN_3Practices_CollaborateExperiment_A3.pdf)
 [![Doing not talking poster](http://goodfornothing.s3.amazonaws.com/toolkit/thumbnails/GFN_3Practices_DoingNotTalking_A3.png)](http://goodfornothing.s3.amazonaws.com/toolkit/posters/GFN_3Practices_DoingNotTalking_A3.pdf)
 
 
 And, of course, the 24 or 48 hour rules of the game!
+
 [![Rules of the game (24 hour version)](http://goodfornothing.s3.amazonaws.com/toolkit/thumbnails/GFN_RulesoftheGame24_A3.png)](http://goodfornothing.s3.amazonaws.com/toolkit/posters/GFN_RulesoftheGame24_A3.pdf)
 [![Rules of the game (48 hour version)](http://goodfornothing.s3.amazonaws.com/toolkit/thumbnails/GFN_RulesoftheGame48_A3.png)](http://goodfornothing.s3.amazonaws.com/toolkit/posters/GFN_RulesoftheGame48_A3.pdf)
 
@@ -152,6 +154,7 @@ Each cause should have max 15 mins to pitch.
 Once the pitches are done – let the crowd know that they need to commit to one of the three challenges. You will have created a space for each cause and have each of the three briefs stuck on a wall with a blank sheet for people to sign up to, download it below.
 
 [![Sign up form](http://goodfornothing.s3.amazonaws.com/toolkit/thumbnails/GFN_SignUp_A3.png)](http://goodfornothing.s3.amazonaws.com/toolkit/posters/GFN_SignUp_A3.pdf)
+
 Turn the music up, offer some drinks and ask people to go and sign up to a cause.
 
 That’s it, there’s no turning back , the experiment has begun...
