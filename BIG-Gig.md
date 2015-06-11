@@ -1,4 +1,4 @@
-Who wants to do this big gig then?! At Mothership we're popping together stuff to hopefully help make things more collaborative, fun and impactful. In typical GFN fashion use what's useful, and add in anything else you think is too! You can vote on whether you're up for it, or decide what you need (and how we can divide and conquer) on our GFN .
+Who wants to do this big gig then?! At Mothership we're popping together stuff to hopefully help make things more collaborative, fun and impactful. In typical GFN fashion use what's useful, and add in anything else you think is too! You can vote on whether you're up for it, or decide what you need (and how we can divide and conquer) on our GFN [Loomio group](https://www.loomio.org/g/Lc5DGC3S/good-for-nothing-crews).
 
 ****Nuts n bolts****
 At Mothership we're popping on a 24 hr gig in London (7PM-7PM) where we're based at Makerversity. We thought it might be ace if other gigs and social were around that week / weekend, but just see what works for you.
