@@ -6,6 +6,8 @@ At Mothership we're popping on a 24 hr gig in London (7PM-7PM) where we're based
 **Starters for 10 brief**
 Dan has popped together a bit of a brief (skip to the bottom to take a look). It's more of a framing to kick off a topic which seemed to resonate with a bunch of crews when we chatted way back around Christmas. The vibe is all about participation (over consumerism). As well as lending itself to most GFN type ventures, it also sits really nicely if you want to organise a social and have a bit of a recruitment drive. 
 
+Dan's also put together our first even 'mothership moments' video of his take on how to put together a top brief.
+
 **Putting together your crew's brief**
 We realised we could be doing a heck of a lot more to share what we've learnt at mothership...and so Mothership Moments was born (we just need a theme tune). It's a 5 minute video of Dan chattering about things that tend to help make a good GFN brief. Take a peek >
 
