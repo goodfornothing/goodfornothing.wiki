@@ -17,7 +17,7 @@ Check out the [Overall GFN Mission](https://drive.google.com/a/socialbusiness.or
 - Feedback & films, blogging (warbling)  & post from cause venture
 
 
- Ticked all the boxes and ready for your GFN Mission? 
+** Ticked all the boxes and ready for your GFN Mission? **
 
 Check out the [Self-organised Challenge](https://trello.com/b/YXJ9QZKR/key-challenges) - a little something from us to assist in accomplishing your GFN mission! This is not prescriptive but a handover that may give you a helping hand to support you in your journey to turn those genius chapter/gig ideas into action!
 
