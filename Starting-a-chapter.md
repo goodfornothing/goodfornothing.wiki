@@ -8,6 +8,10 @@ But broadly you’ll likely need a mix of thinkers/strategists, communications f
 
 The more diverse the better.
 
+## How to start your crew
+
+Check out the [top tips on starting your crew!](https://vimeo.com/59338957).
+
 In the first instance it's worth visiting different collectives, have a cup of tea and talk to them about Good for Nothing and your plans . And get their thoughts on getting involved.
 
 It will involve Twitter, Facebook, phone calls, meeting people for tea and gentle encouragement, but once you’ve got the first gig to happen the community will start to develop itself.
