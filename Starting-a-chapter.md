@@ -8,7 +8,7 @@ But broadly you’ll likely need a mix of thinkers/strategists, communications f
 
 The more diverse the better.
 
-## How to start your crew
+# How to start your crew
 
 Check out the [top tips on starting your crew!](https://vimeo.com/59338957).
 
@@ -17,3 +17,17 @@ In the first instance it's worth visiting different collectives, have a cup of t
 It will involve Twitter, Facebook, phone calls, meeting people for tea and gentle encouragement, but once you’ve got the first gig to happen the community will start to develop itself.
 
 The best bit is you’re going to meet loads of amazing people.
+
+## Bits and bobs
+
+**Firstly** we'll get you an email: bob@goodfornothing.com
+
+**Secondly,** have a read of the Handshake agreement and shout if you've any questions - it's pretty loose, but the big ones are using the platform and not using directly for commercial purpose. If you can sign and scan/ping back that would be ace. We can chat it through more as we're having to adapt it and put a bit more details around with new chapters etc
+
+**Thirdly,** get Warbling away! 
+1. short form (trills)
+2. long form (posts)
+
+Both are pretty intuitive - you can see we've organised blogging into categories/channels around big challenges. Feel free to warble away and encourage your community to do so as well! Using film, photos etc really helps to recruit other folks to join so get creative in storytelling!
+
+
