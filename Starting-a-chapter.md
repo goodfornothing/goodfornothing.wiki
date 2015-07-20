@@ -10,8 +10,6 @@ The more diverse the better.
 
 ## How to start your crew
 
-![The more diverse the better.](https://www.dropbox.com/sh/qcx7v9ui9g24fxj/AABX9kxM_IW7a9EBTbvL0Uf6a/Platform/Design/_assets/Photos?dl=0&preview=7543263296_73bec1629b_o.jpeg)
-
 Check out the [top tips on starting your crew!](https://vimeo.com/59338957).
 
 In the first instance it's worth visiting different collectives, have a cup of tea and talk to them about Good for Nothing and your plans . And get their thoughts on getting involved.
