@@ -8,7 +8,7 @@ But broadly you’ll likely need a mix of thinkers/strategists, communications f
 
 The more diverse the better.
 
-# How to start your crew
+##  How to start your crew
 
 Check out the [top tips on starting your crew!](https://vimeo.com/59338957).
 
@@ -18,7 +18,7 @@ It will involve Twitter, Facebook, phone calls, meeting people for tea and gentl
 
 The best bit is you’re going to meet loads of amazing people.
 
-## Bits and bobs
+###  Bits and bobs
 
 **Firstly** we'll get you an email: bob@goodfornothing.com
 
