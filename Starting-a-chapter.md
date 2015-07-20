@@ -1,5 +1,5 @@
 
-[[[VIDEO HERE]]
+{{{VIDEO HERE}}}
 
 
 Your local GFN community will take time to nurture and it’s the most important ingredient. Without the people, there is no Good for Nothing.
