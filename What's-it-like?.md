@@ -11,7 +11,7 @@ Check out the [Self-organised Challenge](https://trello.com/b/YXJ9QZKR/key-chall
 
 Our [GFN Directory ](https://drive.google.com/a/socialbusiness.org/file/d/0B_f3gn6SdQUtMjhjT0FEQUEtcTQ/view?usp=sharing) has contact details of fellow GFNers and their chapters. Get in touch and drop them a line - some may spill the beans on running similar chapters, give a word of advise or perhaps just offer a magic tip. 
 
-[Here's some](https://vimeo.com/59338957) **top tips on starting your crew.**
+[Top tips on starting your crew](https://vimeo.com/59338957) 
 
 ### Ready to get started?
 
