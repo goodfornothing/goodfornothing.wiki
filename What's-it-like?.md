@@ -9,7 +9,7 @@ Check out the [Self-organised Challenge](https://trello.com/b/YXJ9QZKR/key-chall
 
 **Food for thought:** [Future Youth GFN Gig](https://vimeo.com/59216008) London in 2013 and [GFN Chester Food DisAssembly Gig](https://vimeo.com/132869939). 
 
-## Want some magic advise from fellow GFNers? 
+## Want some magic advice from fellow GFNers? 
 
 ![Collaboration is Key!](https://photos-2.dropbox.com/t/2/AADV9VTkA9F8IZz860CEVF4X0gGRcCRzr4vMa-kMrheTRQ/12/8491413/jpeg/32x32/1/1437418800/0/2/6126000479_5108ef723e_o.jpeg/CJWjhgQgASACIAMgBCAFIAYgBygBKAIoAygH/nyOWu-8eQprcMdw9f2ICwb-090Ath-r7ESUJ2qDkGqw?size=1024x768&size_mode=2) _Collaboration is key!_
 
