@@ -2,15 +2,15 @@
 
 Check out the [Overall GFN Mission](https://drive.google.com/a/socialbusiness.org/file/d/0B_f3gn6SdQUtMjhjT0FEQUEtcTQ/view?usp=sharing).
 
-1. Get started by forming a small crew with a mix of diverse thinkers and do-ers
-1. Visit different collectives and talk over tea
-1. Regular socials to energise your crew
-1. Blagging and gigging with 5 ingredients (the essential nitty gritty bits for your chapter recipe) 
-- Community
-- Search for space with the help of our ‘friends’ with space for 20-60 people, sound, wifi, and food!
-- Challenges (creating brief/concept and select cause partners (must tick the 3 criteria boxes) 
-- Blag food and drink
-- DJ/Music for your weekend sound track
+1.  Get started by forming a small crew with a mix of diverse thinkers and do-ers
+1.  Visit different collectives and talk over tea
+1.  Regular socials to energise your crew
+1.  Blagging and gigging with 5 ingredients (the essential nitty gritty bits for your chapter recipe) 
+   Community
+   Search for space with the help of our ‘friends’ with space for 20-60 people, sound, wifi, and food!
+   Challenges (creating brief/concept and select cause partners (must tick the 3 criteria boxes) 
+   Blag food and drink
+   DJ/Music for your weekend sound track
 1. Design your posters using GFN templates and spread the word! (posters, social media, networking) 
 1. Feedback & films, blogging (warbling)  & post from cause venture
 
