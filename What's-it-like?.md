@@ -1,6 +1,21 @@
 # So, what's it really like running your own chapter?
 
-Check out the [Overall GFN Mission](https://drive.google.com/a/socialbusiness.org/file/d/0B_f3gn6SdQUtMjhjT0FEQUEtcTQ/view?usp=sharing). Ticked all the boxes and ready for your GFN Mission? 
+Check out the [Overall GFN Mission](https://drive.google.com/a/socialbusiness.org/file/d/0B_f3gn6SdQUtMjhjT0FEQUEtcTQ/view?usp=sharing).
+
+1. Get started by forming a small crew with a mix of diverse thinkers and do-ers
+1. Visit different collectives and talk over tea
+1. Regular socials to energise your crew
+1. Blagging and gigging with 5 ingredients (the essential nitty gritty bits for your chapter recipe) 
+1. Community
+1. Search for space with the help of our ‘friends’ with space for 20-60 people, sound, wifi, and food!
+1. Challenges (creating brief/concept and select cause partners (must tick the 3 criteria boxes) 
+1. Blag food and drink
+1. DJ/Music for your weekend sound track
+1. Design your posters using GFN templates and spread the word! (posters, social media, networking) 
+1. Feedback & films, blogging (warbling)  & post from cause venture
+
+
+ Ticked all the boxes and ready for your GFN Mission? 
 
 Check out the [Self-organised Challenge](https://trello.com/b/YXJ9QZKR/key-challenges) - a little something from us to assist in accomplishing your GFN mission! This is not prescriptive but a handover that may give you a helping hand to support you in your journey to turn those genius chapter/gig ideas into action!
 
