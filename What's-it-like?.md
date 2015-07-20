@@ -8,13 +8,9 @@ Check out the [Overall GFN Mission](https://drive.google.com/a/socialbusiness.or
 - Blagging and gigging with 5 ingredients (the essential nitty gritty bits for your chapter recipe) 
 
 1.  Community
-
 1.  Search for space with the help of our ‘friends’ with space for 20-60 people, sound, wifi, and food! 
-
 1.  Challenges (creating brief/concept and select cause partners (must tick the 3 criteria boxes) 
-
 1.  Blag food and drink
-
 1. DJ/Music for your weekend sound track
 
 - Design your posters using GFN templates and spread the word! (posters, social media, networking) 
