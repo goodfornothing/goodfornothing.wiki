@@ -1,6 +1,6 @@
 # So, what's it really like running your own chapter?
 
-Check out the [Overall GFN Mission] **below.**(https://drive.google.com/a/socialbusiness.org/file/d/0B_f3gn6SdQUtMjhjT0FEQUEtcTQ/view?usp=sharing).
+Check out the [Overall GFN Mission]  **below.**(https://drive.google.com/a/socialbusiness.org/file/d/0B_f3gn6SdQUtMjhjT0FEQUEtcTQ/view?usp=sharing).
 
 -  Get started by forming a small crew with a mix of diverse thinkers and do-ers
 -  Visit different collectives and talk over tea
