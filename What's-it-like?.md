@@ -4,7 +4,7 @@ Check out the [Overall GFN Mission](https://drive.google.com/a/socialbusiness.or
 
 Check out the [Self-organised Challenge](https://trello.com/b/YXJ9QZKR/key-challenges) - a little something from us to assist in accomplishing your GFN mission! This is not prescriptive but a handover that may give you a helping hand to support you in your journey to turn those genius chapter/gig ideas into action!
 
-**Food for thought: ** [Future Youth GFN Gig](https://vimeo.com/59216008) London in 2013 and [GFN Chester Food DisAssembly Gig](https://vimeo.com/132869939). 
+**Food for thought:** [Future Youth GFN Gig](https://vimeo.com/59216008) London in 2013 and [GFN Chester Food DisAssembly Gig](https://vimeo.com/132869939). 
 
 ## Want some magic advise from fellow GFNers? 
 
