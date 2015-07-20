@@ -1,3 +1,7 @@
+
+[[[VIDEO HERE]]
+
+
 Your local GFN community will take time to nurture and it’s the most important ingredient. Without the people, there is no Good for Nothing.
 
 So you need to form a small crew to lead your chapter and spread and share the responsibility to grow the community.
