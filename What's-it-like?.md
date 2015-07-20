@@ -2,7 +2,7 @@
 
 Check out the [Overall GFN Mission](https://drive.google.com/a/socialbusiness.org/file/d/0B_f3gn6SdQUtMjhjT0FEQUEtcTQ/view?usp=sharing). Ticked all the boxes and ready for your GFN Mission? 
 
-Check out the ‘Self-organised Challenge’ Trello which is a gift from us to you to support you along the journey to accomplish your GFN mission! This is not prescriptive but a handover that may give you a helping hand to support you in turning those genius chapter/gig ideas into action!
+Check out the [Self-organised Challenge](https://trello.com/b/YXJ9QZKR/key-challenges) Trello which is a gift from us to you to support you along the journey to accomplish your GFN mission! This is not prescriptive but a handover that may give you a helping hand to support you in turning those genius chapter/gig ideas into action!
 
 ## Need some top tips from fellow GFNers? 
 
