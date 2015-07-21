@@ -11,6 +11,8 @@ The [Self-organised Challenge](https://trello.com/b/YXJ9QZKR/key-challenges) is 
 
 ## Want some magic advice from fellow GFNers? 
 
+Lead by our [GFN chapter](http://www.goodfornothing.com/good-in-your-hood) examples.
+
 ![Collaboration is Key!](https://photos-2.dropbox.com/t/2/AADV9VTkA9F8IZz860CEVF4X0gGRcCRzr4vMa-kMrheTRQ/12/8491413/jpeg/32x32/1/1437418800/0/2/6126000479_5108ef723e_o.jpeg/CJWjhgQgASACIAMgBCAFIAYgBygBKAIoAygH/nyOWu-8eQprcMdw9f2ICwb-090Ath-r7ESUJ2qDkGqw?size=1024x768&size_mode=2) _Collaboration is key!_
 
 Our [GFN Directory ](https://drive.google.com/a/socialbusiness.org/file/d/0B_f3gn6SdQUtMjhjT0FEQUEtcTQ/view?usp=sharing) has contact details of fellow GFNers and their chapters. Get in touch and drop them a line - some may spill the beans on running similar chapters, give a word of advice or perhaps just offer a magic tip. 
@@ -36,5 +38,3 @@ Our [GFN Directory ](https://drive.google.com/a/socialbusiness.org/file/d/0B_f3g
 Time to get down with [The GFN Vibe](https://vimeo.com/35791095). 
 
 If you're still super eager then sign, scan & ping back the GFN handshake agreement. 
-
-Lead by our [GFN chapter](http://www.goodfornothing.com/good-in-your-hood) examples.
