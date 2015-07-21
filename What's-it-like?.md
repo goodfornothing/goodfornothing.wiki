@@ -37,4 +37,4 @@ Our [GFN Directory ](https://drive.google.com/a/socialbusiness.org/file/d/0B_f3g
 
 Time to get down with [The GFN Vibe](https://vimeo.com/35791095). 
 
-If you're still super eager then sign, scan & ping back the GFN handshake agreement. 
+If you're still super eager then sign, scan & ping back the [GFN Handshake Agreement ](https://drive.google.com/file/d/0B_f3gn6SdQUtQXlmWDEwSEJnMDBySzdZcm9EY3dxNUMtd3JV/view?usp=sharing). 
