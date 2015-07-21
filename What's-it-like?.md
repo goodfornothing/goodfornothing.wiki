@@ -25,8 +25,8 @@ If you're still super eager then sign, scan & ping back the GFN handshake agreem
 
 Lead by our [GFN chapter](http://www.goodfornothing.com/good-in-your-hood) examples.
 
-| Chapter        | Contact           | Submit a challenge  |
+| Chapter        | Social Media           | Email  |
 | ------------- |:-------------:| -----:|
-| [London](http://www.goodfornothing.com/chapter/london)      |[Facebook](https://www.facebook.com/g00dfornothing) [Twitter](https://twitter.com/g00dfornothing) | [here](http://www.goodfornothing.com/messaging/challenges/chapter/london) |
+| [London](http://www.goodfornothing.com/chapter/london)      |[Facebook](https://www.facebook.com/g00dfornothing) [Twitter](https://twitter.com/g00dfornothing) | (http://www.goodfornothing.com/messaging/challenges/chapter/london) | london@goodfornothing.com
 | [Bristol](http://www.goodfornothing.com/chapter/bristol)      | centered      |   $12 |
 | [Brighton](http://www.goodfornothing.com/chapter/brighton)| are neat      |    $1 |
