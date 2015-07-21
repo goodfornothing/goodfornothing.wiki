@@ -1,6 +1,7 @@
 
 {{{VIDEO HERE}}}
 
+If you want a complete lowdown of what the [GFN](http://www.goodfornothing.com/) journey is all about, read [The Little Book of Good for Nothing](https://www.dropbox.com/s/d32dymcrdhdvnmp/THELITTLEBOOKOFGOODFORNOTHING.pdf?dl=0). 
 
 Your local GFN community will take time to nurture and it’s the most important ingredient. Without the people, there is no Good for Nothing.
 
