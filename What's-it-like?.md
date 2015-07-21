@@ -15,16 +15,6 @@ The [Self-organised Challenge](https://trello.com/b/YXJ9QZKR/key-challenges) is 
 
 Our [GFN Directory ](https://drive.google.com/a/socialbusiness.org/file/d/0B_f3gn6SdQUtMjhjT0FEQUEtcTQ/view?usp=sharing) has contact details of fellow GFNers and their chapters. Get in touch and drop them a line - some may spill the beans on running similar chapters, give a word of advice or perhaps just offer a magic tip. 
 
-[Top tips on starting your crew](https://vimeo.com/59338957) 
-
-### Ready to get started?
-
-Time to get down with [The GFN Vibe](https://vimeo.com/35791095). 
-
-If you're still super eager then sign, scan & ping back the GFN handshake agreement. 
-
-Lead by our [GFN chapter](http://www.goodfornothing.com/good-in-your-hood) examples.
-
 | Chapter        | Social Media| Email |
 | ------------- |:-------------:| -----:|
 | [London](http://www.goodfornothing.com/chapter/london) |[Facebook ](www.facebook.com/g00dfornothing) [Twitter](https://twitter.com/g00dfornothing) | london@goodfornothing.com | 
@@ -38,3 +28,13 @@ Lead by our [GFN chapter](http://www.goodfornothing.com/good-in-your-hood) examp
 | [Nottingham](http://www.goodfornothing.com/chapter/nottingham)  | [Twitter](https://twitter.com/GFNNottingham) | nottingham@goodfornothing.com |
 | [Good for Nothing Girls](http://www.goodfornothing.com/chapter/good-for-nothing-girls) | [Twitter] (https://twitter.com/GFNGirls) | girls@goodfornothing.com | 
 | [Cornwall ](http://www.goodfornothing.com/chapter/cornwall) |    |   cornwall@goodfornothing.com |
+
+[Top tips on starting your crew](https://vimeo.com/59338957) 
+
+### Ready to get started?
+
+Time to get down with [The GFN Vibe](https://vimeo.com/35791095). 
+
+If you're still super eager then sign, scan & ping back the GFN handshake agreement. 
+
+Lead by our [GFN chapter](http://www.goodfornothing.com/good-in-your-hood) examples.
