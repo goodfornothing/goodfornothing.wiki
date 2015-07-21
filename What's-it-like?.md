@@ -29,4 +29,4 @@ Lead by our [GFN chapter](http://www.goodfornothing.com/good-in-your-hood) examp
 | ------------- |:-------------:| -----:|
 | [London](http://www.goodfornothing.com/chapter/london) |[Facebook ](www.facebook.com/g00dfornothing) [Twitter](https://twitter.com/g00dfornothing) | london@goodfornothing.com | 
 | [Bristol](http://www.goodfornothing.com/chapter/bristol)      |      | bristol@goodfornothing.com|
-| [Brighton](http://www.goodfornothing.com/chapter/brighton)| are neat      |    $1 |
+| [Brighton](http://www.goodfornothing.com/chapter/brighton)| [Twitter](https://twitter.com/GFNbrighton) |brighton@goodfornothing.com |
