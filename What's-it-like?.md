@@ -27,6 +27,6 @@ Lead by our [GFN chapter](http://www.goodfornothing.com/good-in-your-hood) examp
 
 | Chapter        | Social Media| Email |
 | ------------- |:-------------:| -----:|
-| [London](http://www.goodfornothing.com/chapter/london) |[Facebook ](www.facebook.com/g00dfornothing) [Twitter](https://twitter.com/g00dfornothing) | | london@goodfornothing.com
+| [London](http://www.goodfornothing.com/chapter/london) |[Facebook ](www.facebook.com/g00dfornothing) [Twitter](https://twitter.com/g00dfornothing) | london@goodfornothing.com | 
 | [Bristol](http://www.goodfornothing.com/chapter/bristol)      | centered      |   $12 |
 | [Brighton](http://www.goodfornothing.com/chapter/brighton)| are neat      |    $1 |
