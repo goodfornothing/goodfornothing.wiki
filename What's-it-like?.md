@@ -28,5 +28,5 @@ Lead by our [GFN chapter](http://www.goodfornothing.com/good-in-your-hood) examp
 | Chapter        | Contact           | Submit a challenge  |
 | ------------- |:-------------:| -----:|
 | [London](http://www.goodfornothing.com/chapter/london)      |[Facebook](https://www.facebook.com/g00dfornothing) [Twitter](https://twitter.com/g00dfornothing) | [here](http://www.goodfornothing.com/messaging/challenges/chapter/london) |
-| col 2 is      | centered      |   $12 |
-| zebra stripes | are neat      |    $1 |
+| [Bristol](http://www.goodfornothing.com/chapter/bristol)      | centered      |   $12 |
+| [Brighton](http://www.goodfornothing.com/chapter/brighton)| are neat      |    $1 |
