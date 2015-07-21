@@ -36,4 +36,5 @@ Lead by our [GFN chapter](http://www.goodfornothing.com/good-in-your-hood) examp
 |[Cape Town](http://www.goodfornothing.com/chapter/cape-town)     |    | cape-town@goodfornothing.com  |
 | [Singapore ](http://www.goodfornothing.com/chapter/singapore)   |    | singapore@goodfornothing.com  |
 | [Nottingham](http://www.goodfornothing.com/chapter/nottingham)  | [Twitter](https://twitter.com/GFNNottingham) | nottingham@goodfornothing.com |
-| [Good for Nothing Girls](http://www.goodfornothing.com/chapter/good-for-nothing-girls) | [Twitter] (https://twitter.com/GFNGirls) | girls@goodfornothing.com
+| [Good for Nothing Girls](http://www.goodfornothing.com/chapter/good-for-nothing-girls) | [Twitter] (https://twitter.com/GFNGirls) | girls@goodfornothing.com | 
+| [Cornwall ](http://www.goodfornothing.com/chapter/cornwall) |    |   cornwall@goodfornothing.com |
