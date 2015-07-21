@@ -23,8 +23,10 @@ Time to get down with [The GFN Vibe](https://vimeo.com/35791095).
 
 If you're still super eager then sign, scan & ping back the GFN handshake agreement. 
 
-| Tables        | Are           | Cool  |
+Lead by our [GFN chapter](http://www.goodfornothing.com/good-in-your-hood) examples.
+
+| Chapter        | Contact           | Submit a challenge  |
 | ------------- |:-------------:| -----:|
-| col 3 is      | right-aligned | $1600 |
+| London      | right-aligned | [here](http://www.goodfornothing.com/messaging/challenges/chapter/london) |
 | col 2 is      | centered      |   $12 |
 | zebra stripes | are neat      |    $1 |
