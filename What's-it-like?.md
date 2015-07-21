@@ -31,3 +31,6 @@ Lead by our [GFN chapter](http://www.goodfornothing.com/good-in-your-hood) examp
 | [Bristol](http://www.goodfornothing.com/chapter/bristol)      |      | bristol@goodfornothing.com|
 | [Brighton](http://www.goodfornothing.com/chapter/brighton)| [Twitter](https://twitter.com/GFNbrighton) |brighton@goodfornothing.com |
 | [Manchester ](http://www.goodfornothing.com/chapter/manchester) |    | manchester@goodfornothing.com |
+| [Wellington](http://www.goodfornothing.com/chapter/wellington)  |    | wellington@goodfornothing.com |
+| [Phnom Penh ](http://www.goodfornothing.com/chapter/phnom-penh) |    | phnom-penh@goodfornothing.com |
+|[Cape Town](http://www.goodfornothing.com/chapter/cape-town)     |    | cape-town@goodfornothing.com  |
