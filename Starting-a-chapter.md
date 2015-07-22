@@ -35,5 +35,5 @@ The best bit is you’re going to meet loads of amazing people.
 
 Both are pretty intuitive - you can see we've organised blogging into categories/channels around big challenges. Feel free to warble away and encourage your community to do so as well! Using film, photos etc really helps to recruit other folks to join so get creative in storytelling!
 
-**Lastly,** we can stream and promote your gig with photos on [Flickr](https://www.flickr.com/photos/goodfornothingflickrs/) & videos on [vimeo](https://vimeo.com/goodfornothing). 
+**4.** We can stream and promote your gig with photos on [Flickr](https://www.flickr.com/photos/goodfornothingflickrs/) & videos on [vimeo](https://vimeo.com/goodfornothing). 
 
