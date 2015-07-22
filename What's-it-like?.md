@@ -55,8 +55,10 @@ Our [GFN Directory ](https://drive.google.com/a/socialbusiness.org/file/d/0B_f3g
 | [Victoria](http://www.goodfornothing.com/chapter/victoria) | | victoria@goodfornothing.com |
 | [Leicester ](http://www.goodfornothing.com/chapter/leicester) | [Twitter](https://twitter.com/gfnleicester) | leicester@goodfornothing.com |
 | [Montreal ](http://www.goodfornothing.com/chapter/montreal) | | montreal@goodfornothing.com |
-| 
-
+| [Sao Paulo ](http://www.goodfornothing.com/chapter/sao-paulo) | [Twitter](https://twitter.com/gfnsaopaulo) | sao-paulo@goodfornothing.com |
+| [Bath](http://www.goodfornothing.com/chapter/bath) | | bath@goodfornothing.com |
+| [Fargo](http://www.goodfornothing.com/chapter/fargo) | | fargo@goodfornothing.com |
+| [New York](http://www.goodfornothing.com/chapter/new-york) | | new-york@goodfornothing.com |
 
 [Top tips on starting your crew](https://vimeo.com/59338957) 
 
