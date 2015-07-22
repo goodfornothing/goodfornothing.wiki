@@ -17,9 +17,9 @@ Lead by our [GFN chapter](http://www.goodfornothing.com/good-in-your-hood) examp
 
 Our [GFN Directory ](https://drive.google.com/a/socialbusiness.org/file/d/0B_f3gn6SdQUtMjhjT0FEQUEtcTQ/view?usp=sharing) has contact details of fellow GFNers and their chapters. Get in touch and drop them a line - some may spill the beans on running similar chapters, give a word of advice or perhaps just offer a magic tip. 
 
-| Chapter        | Social Media| Email |
+| Chapter        | Social Media| Email | Ninja Skill |
 | ------------- |:-------------:| -----:|
-| [London](http://www.goodfornothing.com/chapter/london) |[Facebook ](www.facebook.com/g00dfornothing) [Twitter](https://twitter.com/g00dfornothing) | london@goodfornothing.com | 
+| [London](http://www.goodfornothing.com/chapter/london) |[Facebook ](www.facebook.com/g00dfornothing) [Twitter](https://twitter.com/g00dfornothing) | london@goodfornothing.com | challenges, music & blagging |
 |[London Camden](http://www.goodfornothing.com/chapter/london-camden) | [Twitter](https://twitter.com/gfncamden) | camden@goodfornothing.com |
 | [London East](http://www.goodfornothing.com/chapter/london-east) | [Twitter](https://twitter.com/GFNLondonEast) | london-east@goodfornothing.com |
 | [Bristol](http://www.goodfornothing.com/chapter/bristol)      |      | bristol@goodfornothing.com|
