@@ -25,7 +25,7 @@ The best bit is you’re going to meet loads of amazing people.
 
 ###  Bits and bobs
 
-**Firstly** we'll get you an email: bob@goodfornothing.com
+**Firstly** we'll get you an email: @goodfornothing.com
 
 **Secondly,** have a read of the Handshake agreement and shout if you've any questions - it's pretty loose, but the big ones are using the platform and not using directly for commercial purpose. If you can sign and scan/ping back that would be ace. We can chat it through more as we're having to adapt it and put a bit more details around with new chapters etc
 
