@@ -30,6 +30,9 @@ Our [GFN Directory ](https://drive.google.com/a/socialbusiness.org/file/d/0B_f3g
 | [Nottingham](http://www.goodfornothing.com/chapter/nottingham)  | [Twitter](https://twitter.com/GFNNottingham) | nottingham@goodfornothing.com |
 | [Good for Nothing Girls](http://www.goodfornothing.com/chapter/good-for-nothing-girls) | [Twitter] (https://twitter.com/GFNGirls) | girls@goodfornothing.com | 
 | [Cornwall ](http://www.goodfornothing.com/chapter/cornwall) |    |   cornwall@goodfornothing.com |
+|[Birmingham ](http://www.goodfornothing.com/chapter/birmingham)| [Twitter](https://twitter.com/GFNBirmingham)| birmingham@goodfornothing.com |
+| [Portsmouth](http://www.goodfornothing.com/chapter/portsmouth) | | portsmouth@goodfornothing.com |
+ 
 
 [Top tips on starting your crew](https://vimeo.com/59338957) 
 
