@@ -1,3 +1,0 @@
-Todo.
-
-Supply PSD template.
