@@ -1,1 +1,0 @@
-Check out this vid from Dan on popping together [ace challenges for gigs >](https://vimeo.com/130533701)
