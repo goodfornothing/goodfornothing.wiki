@@ -8,7 +8,7 @@ We urge you to support organisations working within those spaces.
 
 We have 3 main criteria when selecting the project or organisation you're going to support:
 
-**Up and running ** – concept is proven with an owner/team
+**Up and running** – concept is proven with an owner/team
 
 **Disruptive idea** – that is tackling a social and/or environmental issue within our current focus
 
