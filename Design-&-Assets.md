@@ -1,5 +1,9 @@
 The look and feel of GFN is fixed. We've worked really hard finding our personality and voice, so please take the assets, materials and guidelines we've created and make them work for your city.
 
+We've learnt quite a bit from every GFN gig and have created some stuff to help a bunch of people to self organise and get things done rapidly.
+
+Most of it you can find scattered around this toolkit, but there's more... everything you may need (such as fonts, Illustrator files etc.) can be found in the public [GFN Toolkit dropbox folder](https://www.dropbox.com/sh/qcx7v9ui9g24fxj/nOJLzCyN2n).
+
 In terms of communicating your events, the basic requirement is an eflyer and poster, you can take the template we've provided and customise it with your information (click on the poster to download the file).
 
 [![GFN gig template](http://goodfornothing.s3.amazonaws.com/toolkit/thumbnails/GFN_Gig.png)](http://goodfornothing.s3.amazonaws.com/toolkit/posters/GFN_Template_Final.ai)
