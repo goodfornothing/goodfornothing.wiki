@@ -1,1 +1,1 @@
-<iframe src="https://drive.google.com/file/d/0B0oB-tiZoLTyeHQ5YkppdU9iZEU/preview" width="640" height="480"></iframe>
+![](https://lh4.googleusercontent.com/8wyvcs2xe8XZT_CXMzxuEa_274LgZ4fwjw6wt8EW_T7GuMyUqKVgR7NeI_DbO6Hpw6hZl7zF7InHxoQ=w2210-h1224-rw)
