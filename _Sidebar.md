@@ -1,5 +1,5 @@
-<<Home>>
+Home
 
-<<How GFN Rolls>> 
+How GFN Rolls 
 
-<<Selecting the Right project >>
+Selecting the Right project
