@@ -1,10 +1,10 @@
-Welcome to the Good For Nothing Wiki.
+Welcome to the Good For Nothing Toolkit
 
-This is where
+This is where:
 
-1. The Mothership shares the resources you need to run your chapter
-2. You can learn from other chapters
-3. You can contribute your own learnings and materials for the Good For Nothing community 
+1. There are handy explanations and guides about how to run your chapter
+2. Links to all of the creative assets (logos, fonts, posters, etc)
+3. You can also add/share to this as a chapter leader to make the Good For Nothing community get better!
 
 * 01.06.17 we are working on making the Wiki slick, please bear with us *
 
