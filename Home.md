@@ -1,6 +1,6 @@
 Welcome to the Good For Nothing Toolkit
 
-This is a handbook of resources and 'How To' guides that we've pulled together over the years, which we built to help you run your chapter. 
+This handbook of resources and 'How To' guides is to help you run your chapter. 
 
 1. This serves as a guidebook, but not an instruction manual, feel free to iterate, experiment and make it your own. 
 2. You can find the creative assets (logos, fonts, posters, etc) as well as links to videos and photos to bring the Good For Nothing experience to life. 
