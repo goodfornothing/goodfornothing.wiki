@@ -1,7 +1,7 @@
 The look and feel of GFN is fixed. We've worked really hard finding our personality and voice, so please take the assets, materials and guidelines we've created and make them work for your city. Plus we've learnt quite a bit from every GFN gig and have created some stuff to help a bunch of people to self organise and get things done rapidly.
 
 
-Although they are still using the GFN bird, logo, colours and fonts it's fun that some chapters have created their own Good For Nothing chapter birds (have a look [here])(https://www.dropbox.com/sh/0lrf3i2d8eoj5zm/AAAwHHQeVxPZInXJMII7Lcbca?dl=0) so if you're a designer and want to make your own bird that would be fun to do. Go for it. 
+Although they are still using the GFN bird, logo, colours and fonts it's fun that some chapters have created their own Good For Nothing chapter birds [take a look here](https://www.dropbox.com/sh/0lrf3i2d8eoj5zm/AAAwHHQeVxPZInXJMII7Lcbca?dl=0) so if you're a designer and want to make your own bird that would be fun to do. Go for it. 
 
 # Everything you may need can be found in your [GFN Toolkit dropbox folder](https://www.dropbox.com/sh/qcx7v9ui9g24fxj/AAAzkJ061Q58iGKJDZIltMTGa?dl=0)
 ## and here's the short cut hyperlinks:
