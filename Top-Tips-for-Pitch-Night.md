@@ -10,3 +10,26 @@ Each project will have a sheet [[like this](https://www.dropbox.com/s/w4jszjj8wu
 
 ## 5. If you like the sound of a project get involved - it doesn't have to stop tonight
 There'll be time for introducing yourself, leaving them your details and follow up! If they don't win the 3hr gig, there's no reason you couldn't do a gig for them later on in 2018. 
+
+
+____________________________________________________________________________________
+
+# Flow 
+
+### 5pm  // Crew Arrive
+Set Up - banner, flyers, project stations, swag, check in area, sign up area, turn up the music
+
+### 6pm - 6.35pm // Folks Arrive
+Offer them a drink, let them know where the loos are, encourage them to sign up to GFN and introduce themselves to people, let them know we’ll be starting at 6:40pm
+
+### 6.35 - 6.40pm // Take A Seat 
+
+### 6.40 - 6.50pm // Good For Nothing Intro 
+
+### 6.50 - 7pm // Boston Tea Party Intro + Intro to this evening's event 
+
+
+
+
+
+
