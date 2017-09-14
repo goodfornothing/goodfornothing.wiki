@@ -10,4 +10,3 @@ Each project will have a sheet [[like this](https://www.dropbox.com/s/w4jszjj8wu
 
 ## 5. If you like the sound of a project get involved - it doesn't have to stop tonight
 There'll be time for introducing yourself, leaving them your details and follow up! If they don't win the 3hr gig, there's no reason you couldn't do a gig for them later on in 2018. 
-
