@@ -1,4 +1,4 @@
-Welcome to the Good For Nothing Toolkit
+Welcome to the Good For Nothing Wiki.
 
 This handbook of resources and 'How To' guides is to help you run your chapter. 
 
