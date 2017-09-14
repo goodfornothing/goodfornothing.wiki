@@ -63,12 +63,16 @@ What you love about the projects and builds, ideas, improvements
 Vote for your three favourite projects (10 mins)
 
 ### 8:50pm - 9:00pm // Thank you's 
-Ideally the chapter crew will get up and say a few words - thanks to BTP for the space and refreshments and support, to the projects for pitching and of course to the GFNers in the room who have signed up to be a part of this new chapter. 
-Encourage everyone to leave feedback for what we (as a new chapter experimenting with a new model) could do differently and try to make sure everyone is signed up as a new member on their way out the door with Good Egg cards to give to friends and family (enclosed in goody bag). 
+Ideally the chapter crew will get up and say a few words:
+* Thanks to BTP for the space and refreshments and support
+* Massive round of applause to the projects for pitching 
+* And a huge thanks of course to the GFNers in the room who have signed up to be a part of this new chapter
+* Encourage everyone to leave feedback for what we (as a new chapter experimenting with a new model) could do differently 
+* Try to make sure everyone is signed up as a new member on their way out the door otherwise we won't be able to communicate with them again. Send them away with Good Egg cards to give to friends and family (enclosed in goody bag). 
 
 The End - Well done everyone! 
 
-
+### 9:00pm - 9:30pm - Help BTP put the cafe back to normal and thank the team for being there   
 
 
 
