@@ -1,6 +1,6 @@
 We are a growing community of thinkers, do-ers, dreamers, makers and tinkerers, finding time to gift our ideas, skills and energy to help accelerate the impact of social innovators, change makers and epic projects of social good.
 
-We’re an open creative generosity movement. A [rebellion of the heart](https://www.dropbox.com/s/8zvm8bhsa69fx10/Screen%20Shot%202017-07-19%20at%2011.19.29.png?dl=0)
+We’re an open creative generosity movement. A [rebellion of the heart](https://drive.google.com/open?id=1NCFGFlJE6CUKlaJvreneEquqzxFFFzOK)
 
 <a href="https://player.vimeo.com/video/217045151" width="640" height="360" frameborder="0" webkitallowfullscreen mozallowfullscreen allowfullscreen> Watch this video of Co-Founder Dan Burgess explaining Good For Nothing 
 
