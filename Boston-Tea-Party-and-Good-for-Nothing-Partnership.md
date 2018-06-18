@@ -19,7 +19,7 @@ And here's the format explained in a bit more detail:[3 Month Toolkit](https://d
 
 Here is a description of the [Chapter Leader Roles](https://drive.google.com/open?id=1I1YCEjcS3_U4VZjygyx__gVgTMdLncPE)
 
-Here's all the [joint logo graphics](https://www.dropbox.com/sh/xr3wxe5pqnkckrh/AADLDvOnefOwB55rMSPfutAca?dl=0) that were created by SunHouse Creative in Bath - they did Good For Nothing too! 
+Here's all the [joint logo graphics](https://drive.google.com/drive/folders/1XuUQGLT2T6MQyXT2NcLkj0fZtnr9KKWe?usp=sharing) that were created by SunHouse Creative in Bath - they did Good For Nothing too! 
 
 # Here's an overview of the [three month format](https://drive.google.com/open?id=1qIOSe57EkYUaJTurkk8aiq5rCApaiX1e)
 
