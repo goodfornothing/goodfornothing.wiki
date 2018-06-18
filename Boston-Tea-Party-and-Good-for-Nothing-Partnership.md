@@ -15,13 +15,13 @@ This format could be used outside of the Boston Tea Party framework for other ch
 This is what we shared with the group that came together on our opening launch parties in Bristol, Bath, Birmingham and Exeter: 
 [Launch Night Slides](https://drive.google.com/open?id=1ohRo8-qN9vB8e8zM228Uq8erSKZFUdu1)
 
-And here's the format explained in a bit more detail:[3 Month Toolkit](https://www.dropbox.com/s/k2zcr5mfgrr50oa/New%20GFN%20toolkit.pdf?dl=0)
+And here's the format explained in a bit more detail:[3 Month Toolkit](https://drive.google.com/open?id=10LK6UKWuAjUoHfLUOnTgVUL7ZCBFtgbv)
 
-Here is a description of the [Chapter Leader Roles](https://www.dropbox.com/s/oze471y0loahk7l/New%20format%20posters%20-%20chapter%20crew.pdf?dl=0)
+Here is a description of the [Chapter Leader Roles](https://drive.google.com/open?id=1I1YCEjcS3_U4VZjygyx__gVgTMdLncPE)
 
 Here's all the [joint logo graphics](https://www.dropbox.com/sh/xr3wxe5pqnkckrh/AADLDvOnefOwB55rMSPfutAca?dl=0) that were created by SunHouse Creative in Bath - they did Good For Nothing too! 
 
-# Here's an overview of the [three month format](https://www.dropbox.com/s/71t3r5j99rlmyca/New%20format%20posters%20-%203%20month%20approach%20%281%29.pdf?dl=0)
+# Here's an overview of the [three month format](https://drive.google.com/open?id=1qIOSe57EkYUaJTurkk8aiq5rCApaiX1e)
 
 ## * Step 1 / THE CALL OUT
 
