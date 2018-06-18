@@ -21,6 +21,6 @@
 
 * Arrange a casual get together in person with your new crew and show them around the Nest, Wiki and Toolkit. Read all that’s available to you and have a good explore, watch the videos, check out the gallery and get a sense of what this is all about. Feel free to reach out to Mothership for a final call to get your remaining questions answered.
  
-* Sign the [handshake agreement](https://www.dropbox.com/s/qjgolco7ney9739/GFN%20Handshake%20Agreement%20Final.pdf?dl=0)
+* Sign the [handshake agreement](https://drive.google.com/open?id=1F16JQRUOQZDsWBkaYwWj8B-HJ7_HhhFS)
 
 * Mothership will set up your chapter@goodfornothing.com email and a chapter Twitter handle. e.g. @GFNBath... Please avoid setting up your own Chapter Facebook or Instagram account - we’ll keep them central and you can post from the main page - our sense tells us we'll get a bigger following as a collective. 
