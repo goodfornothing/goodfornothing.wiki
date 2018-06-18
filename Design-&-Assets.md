@@ -11,7 +11,7 @@ Although they are still using the GFN bird, logo, colours and fonts it's fun tha
 * [Poster Templates](https://drive.google.com/drive/folders/1uCtshEgg90GehylKjT5NNL-aOYC9uqiv?usp=sharing)
 * [Illustrations and Graphics](https://drive.google.com/drive/folders/1vNFsbFbZbDxYwcWa4KmspXAALqrSE-JR?usp=sharing)
 
-In terms of communicating your events, the basic requirement is an eflyer and a poster, you can take any of the templates from [here](https://www.dropbox.com/sh/8dulnxetbet4uam/AAD9X_e9hov73EacQB6TYUu_a?dl=0) and customise it with your information. Here's some ideas to get you thinking...
+In terms of communicating your events, the basic requirement is an eflyer and a poster, you can take any of the templates from [here](https://drive.google.com/drive/folders/1uCtshEgg90GehylKjT5NNL-aOYC9uqiv?usp=sharing) and customise it with your information. Here's some ideas to get you thinking...
 
 [![GFN gig template](http://goodfornothing.s3.amazonaws.com/toolkit/thumbnails/GFN_Gig.png)](http://goodfornothing.s3.amazonaws.com/toolkit/posters/GFN_Template_Final.ai)
 [![GFN in a Pub Poster](http://goodfornothing.s3.amazonaws.com/toolkit/thumbnails/GFNinaPub.png)](http://goodfornothing.s3.amazonaws.com/toolkit/posters/GFNinaPub.png)
