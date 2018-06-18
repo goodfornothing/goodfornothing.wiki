@@ -25,11 +25,11 @@ Here's all the [joint logo graphics](https://drive.google.com/drive/folders/1XuU
 
 ## * Step 1 / THE CALL OUT
 
-This is a Call Out for local innovators to apply to pitch night, here's a pdf of the Bristol [poster](https://www.dropbox.com/s/io6cvf79u8tuuji/New%20format%20posters%20-%20local%20innovator%20call-out.pdf?dl=0) to give you an idea. You'll find the blank posters [here] and you can download the font [here](https://www.dropbox.com/sh/vw7z78aswph2i9i/AACgP69d4Bakgpcdy1bSgU9Wa?dl=0). Read about [How to select the right project](https://github.com/goodfornothing/goodfornothing/wiki/3.-Selecting-the-right-project)
+This is a Call Out for local innovators to apply to pitch night, here's a pdf of the Bristol [poster](https://drive.google.com/open?id=1h-IUO6fv8FRgKR-QegcOf9sGMiM-lDsM) to give you an idea. You'll find the blank posters [here](https://drive.google.com/open?id=1MZo0ESlcl8nFeWIyo-_QdamqaN-qiKCL) and you can download the font [here](https://drive.google.com/drive/u/1/folders/1KFVs1js50FoeHihBi2hLlnKX_5hRKxhs). Read about [How to select the right project](https://github.com/goodfornothing/goodfornothing/wiki/3.-Selecting-the-right-project)
  
 ## * Step 2 / PITCH NIGHT
 
-The Pitch Night where the ten best applicants get to share their story. Here's the format for the [3 minute pitches](https://www.dropbox.com/s/sk8dvcnb0s80k6u/New%20format%20posters%20-%20pitch%20format%20brief.pdf?dl=0)
+The Pitch Night where the ten best applicants get to share their story. Here's the format for the [3 minute pitches](https://drive.google.com/open?id=1L_QE5mdN8ISgJQVOMHV8wV5RVIe6bkkw)
 
 ## * Step 3 / VOTE
 
@@ -41,6 +41,6 @@ The three shortlisted projects will be featured in the BTP cafe and online and p
 
 ## * Step 5 / GIG
 
-The winning project gets a three hour gig all on their challenges. Here's the [format](https://www.dropbox.com/s/a4k5e0xpf81souj/New%20format%20posters%20-%20gfn%20evening%20gig.pdf?dl=0) for the gig. 
+The winning project gets a three hour gig all on their challenges. Here's the [format](https://drive.google.com/open?id=1zp7zl1vCwBABtU-lkKLBcP3D8b1pQyuf) for the gig. 
 
 This is all a bit of an experiment, we look forward to seeing how it all goes, iterating, hearing your feedback, connecting the four cities (Bristol, Bath, Exeter and Birmingham) to share learnings, and hopefully this will be a fun, easy way for lots more people to get involved. In the meantime, thank you for joining us, let us know how we can help you make this a huge success, give feedback, ask questions and we'll be golden! = )  
