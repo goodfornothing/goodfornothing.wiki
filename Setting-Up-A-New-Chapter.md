@@ -2,7 +2,7 @@
 
 * Since you’re already in the Wiki, you will have shared a call with someone at the GFN Mothership to grant you access in here.  
 
-* You’ll have gathered a crew made up of thinkers and do-ers, with varying skills to offer - check out [these roles](https://www.dropbox.com/s/oze471y0loahk7l/New%20format%20posters%20-%20chapter%20crew.pdf?dl=0) to help define who is doing what and collectively running your chapter. You can have more than one person doing each one and share the load. Or you may find one person assumes two roles if they have more time on their hands. 
+* You’ll have gathered a crew made up of thinkers and do-ers, with varying skills to offer - check out [these roles](https://drive.google.com/open?id=1I1YCEjcS3_U4VZjygyx__gVgTMdLncPE) to help define who is doing what and collectively running your chapter. You can have more than one person doing each one and share the load. Or you may find one person assumes two roles if they have more time on their hands. 
 
 * You will have hopefully decided on and approached a handful of spaces in your community and asked whether they’d be up for gifting you some space, for nothing. Could be a community hall, a local hub, or out of hours in a funky local restaurant in the morning, or a cafe in the evening. 
 
