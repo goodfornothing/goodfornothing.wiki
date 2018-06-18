@@ -13,7 +13,7 @@ The new format is a three month cycle. The 3 month process includes finding loca
 This format could be used outside of the Boston Tea Party framework for other chapters too. You can read more about that [here](https://medium.com/@g00dfornothing/one-city-three-months-10-projects-gig-repeat-5d5341831a20). 
 
 This is what we shared with the group that came together on our opening launch parties in Bristol, Bath, Birmingham and Exeter: 
-[Launch Night Slides](https://www.dropbox.com/s/7pp37jpen5q36zy/GFN%20BTP%20LAUNCH%20NIGHT%20DB%20%281%29.pdf?dl=0)
+[Launch Night Slides](https://drive.google.com/open?id=1ohRo8-qN9vB8e8zM228Uq8erSKZFUdu1)
 
 And here's the format explained in a bit more detail:[3 Month Toolkit](https://www.dropbox.com/s/k2zcr5mfgrr50oa/New%20GFN%20toolkit.pdf?dl=0)
 
