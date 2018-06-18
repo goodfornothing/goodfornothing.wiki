@@ -14,4 +14,4 @@ We have 3 main criteria when selecting the project or organisation you're going 
 
 **Up for the party** – willing to open up and let the Good for Nothing crew work freely on their brief
 
-Here's some projects and their challenges that we have worked on in the past. [Click here to view](https://www.dropbox.com/s/906vopv8xtkmk7w/GFN%20INSPIRATION%20FOR%20BTP%20NEW%20EDIT.pdf?dl=0)
+Here's some projects and their challenges that we have worked on in the past. [Click here to view](https://drive.google.com/open?id=18pGS7kgvWreWkSw777KHiIFtweMkPEmw)
